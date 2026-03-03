@@ -1,8 +1,7 @@
 import streamlit as st
 
-# ==============================
+
 # TITLE
-# ==============================
 
 st.title("Career Insight Mini App")
 st.subheader("Discover your potential path")
@@ -10,25 +9,20 @@ st.markdown("This demo app showcases Streamlit UI components.")
 
 st.write("---")
 
-# ==============================
 # SIDEBAR
-# ==============================
 
 st.sidebar.title("Menu")
 page = st.sidebar.selectbox("Select Section", ["Home", "Explore", "About"])
 
-# ==============================
 # HOME
-# ==============================
 
 if page == "Home":
     st.header("Welcome")
     st.write("Use this app to explore career suggestions based on your interests.")
     st.success("Navigate to Explore from sidebar.")
 
-# ==============================
+
 # EXPLORE SECTION
-# ==============================
 
 elif page == "Explore":
 
@@ -75,18 +69,15 @@ elif page == "Explore":
         else:
             st.success("Great confidence level!")
 
-# ==============================
+
 # ABOUT
-# ==============================
 
 elif page == "About":
     st.header("About This App")
     st.write("This application demonstrates usage of basic Streamlit components.")
     st.markdown("**Developed for classroom demonstration.**")
 
-# ==============================
 # FILE UPLOADER
-# ==============================
 
 st.write("---")
 st.subheader("Upload Resume (Demo)")
